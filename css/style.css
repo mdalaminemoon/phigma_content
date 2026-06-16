@@ -1,0 +1,81 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+ul ,ol{
+   list-style-type: none;
+}
+
+
+#partOne{
+     margin: 34px 0;
+}
+#partTwo{
+    background: #5956E8;
+    padding: 183px 0;
+}
+.section{
+    width: 1170px;
+    margin: 0 auto;
+}
+.headerFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ol{
+    display: flex;
+    gap: 30px;
+}
+.menu ol li{
+    color: #181818;
+    font-weight: 700;
+    font-size: 18px;
+    transition: .5s;
+    
+}
+.menu ol li:hover{
+    
+    color: #5956E8;
+    
+}
+.headerBtn button{
+    padding: 13px 24px;
+    background: #5956E8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+
+.bannerPartFlex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bannerPartOne h1{
+    width: 501px;
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 80px;
+    color: white;
+}
+.bannerPartOne p{
+    line-height: 27px;
+    color: white;
+    width: 542px;
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+.bannerBtn button{
+    font-size: 18px;
+    font-weight: 500;
+    padding: 13px 22px;
+    background: white;
+    color: #5956E8;
+    border: none;
+    border-radius: 10px;
+}
